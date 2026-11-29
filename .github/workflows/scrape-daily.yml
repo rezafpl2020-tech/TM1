@@ -38,7 +38,7 @@ jobs:
     timeout-minutes: 350
 
     env:
-      SEASON:            '2025'
+      SEASON:            '2026'
       DCARIBOU_IMAGE:    dcaribou/transfermarkt-scraper:main
       TM_CONTROL_REPO:   https://github.com/Transfermarket-coord/tm-control.git
       CONTROL_RAW_BASE:  https://raw.githubusercontent.com/Transfermarket-coord/tm-control/main
