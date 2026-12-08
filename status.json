@@ -1,15 +1,15 @@
 {
   "account_id": 1,
   "initialized_at": "2026-04-18T17:08:02Z",
-  "last_backfill_at": "2026-12-07T13:21:00+00:00",
+  "last_backfill_at": "2026-12-08T14:41:09+00:00",
   "last_backfill_seasons": [
     "DIMS",
-    "2024",
-    "2023"
+    "2022",
+    "2021"
   ],
   "last_month": "2026-12",
   "last_run_at": "2026-12-08T13:14:55+00:00",
   "last_run_minutes": 21,
-  "last_run_workflow": "scrape-daily",
-  "minutes_used_this_month": 202
+  "last_run_workflow": "scrape-backfill",
+  "minutes_used_this_month": 244
 }

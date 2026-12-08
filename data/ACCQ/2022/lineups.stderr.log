@@ -13,56 +13,666 @@
 └───────────────────────────────┴──────┘
 [90m[ParselCrawler][0m [32mINFO [0m Crawled 0/27 pages, 0 failed requests, desired concurrency 10.
 [90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 34/52 pages, 0 failed requests, desired concurrency 10.
-[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/aufstellung/spielbericht/3487368 due to: Error status code returned (status code: 502).. File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_basic_crawler.py", line 1545, in _raise_for_error_status_code,     raise HttpStatusCodeError('Error status code returned', status_code)
-[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/aufstellung/spielbericht/3487368 due to: Error status code returned (status code: 502).. File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_basic_crawler.py", line 1545, in _raise_for_error_status_code,     raise HttpStatusCodeError('Error status code returned', status_code)
-[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/aufstellung/spielbericht/3487368 due to: Error status code returned (status code: 502).. File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_basic_crawler.py", line 1545, in _raise_for_error_status_code,     raise HttpStatusCodeError('Error status code returned', status_code)
-[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/aufstellung/spielbericht/3487368 failed and reached maximum retries
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487370 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487379 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487377 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487374 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487365 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487383 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487359 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487373 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487366 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487380 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487367 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487360 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487375 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487382 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487364 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487381 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487376 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487362 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487371 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487368 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487363 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487372 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487370 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487384 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487361 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487385 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487365 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487366 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487379 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487359 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487374 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487377 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487373 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487383 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487380 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487360 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487364 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487371 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487362 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487375 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487382 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487381 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487376 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487367 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487368 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487366 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487370 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487363 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487361 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487385 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487379 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487365 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487372 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487384 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487377 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487359 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487380 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487360 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487364 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487383 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487374 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487371 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487373 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487376 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487375 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487362 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487368 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487381 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487382 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487367 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487366 failed and reached maximum retries
  Traceback (most recent call last):
-  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 100, in __call__
-    result = await middleware_instance.action()
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 40, in action
-    self.output_context = await self.generator.__anext__()
-                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_abstract_http/_abstract_http_crawler.py", line 296, in _handle_status_code_response
-    self._raise_for_error_status_code(status_code)
-  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_basic_crawler.py", line 1545, in _raise_for_error_status_code
-    raise HttpStatusCodeError('Error status code returned', status_code)
-crawlee.errors.HttpStatusCodeError: Error status code returned (status code: 502).
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 49/53 pages, 1 failed requests, desired concurrency 11.
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 51/53 pages, 1 failed requests, desired concurrency 12.
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 51/53 pages, 1 failed requests, desired concurrency 13.
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 51/53 pages, 1 failed requests, desired concurrency 13.
-[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
-┌───────────────────────────────┬───────────────┐
-│ requests_finished             │ 51            │
-│ requests_failed               │ 1             │
-│ retry_histogram               │ [51, 0, 0, 1] │
-│ request_avg_failed_duration   │ 16.7ms        │
-│ request_avg_finished_duration │ 2.89s         │
-│ requests_finished_per_minute  │ 51            │
-│ requests_failed_per_minute    │ 1             │
-│ request_total_duration        │ 2min 27.4s    │
-│ requests_total                │ 52            │
-│ crawler_runtime               │ 59.99s        │
-└───────────────────────────────┴───────────────┘
-[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 4; desired_concurrency = 13; cpu = 0.0; mem = 0.0; event_loop = 0.0; client_info = 0.0
-[90m[ParselCrawler][0m [32mINFO [0m Crawled 51/53 pages, 1 failed requests, desired concurrency 13.
-[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378 due to: . ,  File "/usr/local/lib/python3.12/site-packages/crawlee/http_clients/_impit.py", line 133, in crawl,     response = await client.request(
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487370 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487384 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487372 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487363 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487361 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [33mWARN [0m Retrying request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487385 due to: list index out of range. File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__,     o = super().__getitem__(pos)
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487359 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487379 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487365 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487377 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487380 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487362 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487383 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487373 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487371 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487360 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487375 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487376 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487364 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487374 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487384 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487381 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487372 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487382 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487385 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487367 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487363 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487361 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
+[90m[ParselCrawler][0m [31mERROR[0m Request to https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487368 failed and reached maximum retries
+ Traceback (most recent call last):
+  File "/usr/local/lib/python3.12/site-packages/crawlee/crawlers/_basic/_context_pipeline.py", line 114, in __call__
+    await final_context_consumer(cast('TCrawlingContext', crawling_context))
+  File "/usr/local/lib/python3.12/site-packages/crawlee/_utils/wait.py", line 37, in wait_for
+    return await asyncio.wait_for(operation(), timeout.total_seconds())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/usr/local/lib/python3.12/site-packages/crawlee/router.py", line 124, in __call__
+    return await user_defined_handler(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/tfmkt/crawlers/game_lineups.py", line 42, in parse
+    home_lineup = lineups_elements[0]
+                  ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.12/site-packages/parsel/selector.py", line 139, in __getitem__
+    o = super().__getitem__(pos)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: list index out of range
 [90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
-[90m[ParselCrawler][0m [32mINFO [0m Error analysis: total_errors=5 unique_errors=2
+[90m[ParselCrawler][0m [32mINFO [0m Error analysis: total_errors=108 unique_errors=1
 [90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
 ┌───────────────────────────────┬───────────────┐
-│ requests_finished             │ 53            │
-│ requests_failed               │ 1             │
-│ retry_histogram               │ [52, 1, 0, 1] │
-│ request_avg_failed_duration   │ 16.7ms        │
-│ request_avg_finished_duration │ 2.83s         │
-│ requests_finished_per_minute  │ 51            │
-│ requests_failed_per_minute    │ 0             │
-│ request_total_duration        │ 2min 30.0s    │
-│ requests_total                │ 54            │
-│ crawler_runtime               │ 1min 2.7s     │
+│ requests_finished             │ 0             │
+│ requests_failed               │ 27            │
+│ retry_histogram               │ [0, 0, 0, 27] │
+│ request_avg_failed_duration   │ 40.3ms        │
+│ request_avg_finished_duration │ None          │
+│ requests_finished_per_minute  │ 0             │
+│ requests_failed_per_minute    │ 2053          │
+│ request_total_duration        │ 1.09s         │
+│ requests_total                │ 27            │
+│ crawler_runtime               │ 788.8ms       │
 └───────────────────────────────┴───────────────┘
-[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/aufstellung/spielbericht/3487368: Error status code returned (status code: 502).
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487366: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487370: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487359: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487379: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487365: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487377: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487380: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487362: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487383: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487373: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487371: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487360: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487375: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487376: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487364: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487374: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487384: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487381: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487372: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487382: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487385: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487367: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487378: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487363: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487361: list index out of range
+[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487368: list index out of range
