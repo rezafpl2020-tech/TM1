@@ -1,0 +1,1271 @@
+=== 20AC EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 77.3ms  │
+│ requests_finished_per_minute  │ 695     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 154.5ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 172.7ms │
+└───────────────────────────────┴─────────┘
+
+=== A23Q EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 110.9ms │
+│ requests_finished_per_minute  │ 500     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 221.8ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 240.1ms │
+└───────────────────────────────┴─────────┘
+
+=== ACCQ EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 64.0ms  │
+│ requests_finished_per_minute  │ 823     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 128.1ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 145.8ms │
+└───────────────────────────────┴─────────┘
+
+=== ARG2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 110.9ms │
+│ requests_finished_per_minute  │ 497     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 221.7ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 241.3ms │
+└───────────────────────────────┴─────────┘
+
+=== BRA2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 76.6ms  │
+│ requests_finished_per_minute  │ 700     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 153.2ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 171.5ms │
+└───────────────────────────────┴─────────┘
+
+=== BZ1A EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 72.5ms  │
+│ requests_finished_per_minute  │ 737     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 145.1ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 162.8ms │
+└───────────────────────────────┴─────────┘
+
+=== CA20 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 133.7ms │
+│ requests_finished_per_minute  │ 421     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 267.3ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 285.2ms │
+└───────────────────────────────┴─────────┘
+
+=== CA25 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 74.3ms  │
+│ requests_finished_per_minute  │ 719     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 148.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 166.9ms │
+└───────────────────────────────┴─────────┘
+
+=== CA27 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 100.6ms │
+│ requests_finished_per_minute  │ 549     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 201.1ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 218.7ms │
+└───────────────────────────────┴─────────┘
+
+=== CA53 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 41.7ms  │
+│ requests_finished_per_minute  │ 1193    │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 83.5ms  │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 100.5ms │
+└───────────────────────────────┴─────────┘
+
+=== CAFA EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 111.8ms │
+│ requests_finished_per_minute  │ 492     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 223.7ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 243.9ms │
+└───────────────────────────────┴─────────┘
+
+=== CEQ EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 96.5ms  │
+│ requests_finished_per_minute  │ 570     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 192.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 210.6ms │
+└───────────────────────────────┴─────────┘
+
+=== CLI EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 77.5ms  │
+│ requests_finished_per_minute  │ 694     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 155.0ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 172.8ms │
+└───────────────────────────────┴─────────┘
+
+=== CLIY EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 82.9ms  │
+│ requests_finished_per_minute  │ 646     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 165.8ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 185.9ms │
+└───────────────────────────────┴─────────┘
+
+=== CLQ EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 108.7ms │
+│ requests_finished_per_minute  │ 511     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 217.5ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 235.0ms │
+└───────────────────────────────┴─────────┘
+
+=== CONC EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 116.6ms │
+│ requests_finished_per_minute  │ 477     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 233.2ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 251.7ms │
+└───────────────────────────────┴─────────┘
+
+=== CS EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 101.2ms │
+│ requests_finished_per_minute  │ 545     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 202.4ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 220.1ms │
+└───────────────────────────────┴─────────┘
+
+=== ES2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 69.9ms  │
+│ requests_finished_per_minute  │ 762     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 139.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 157.6ms │
+└───────────────────────────────┴─────────┘
+
+=== GI1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 82.3ms  │
+│ requests_finished_per_minute  │ 655     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 164.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 183.3ms │
+└───────────────────────────────┴─────────┘
+
+=== IR1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 105.1ms │
+│ requests_finished_per_minute  │ 524     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 210.1ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 229.2ms │
+└───────────────────────────────┴─────────┘
+
+=== IT1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 70.4ms  │
+│ requests_finished_per_minute  │ 759     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 140.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 158.2ms │
+└───────────────────────────────┴─────────┘
+
+=== JAP3 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 77.3ms  │
+│ requests_finished_per_minute  │ 696     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 154.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 172.5ms │
+└───────────────────────────────┴─────────┘
+
+=== JEMP EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 108.2ms │
+│ requests_finished_per_minute  │ 514     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 216.3ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 233.4ms │
+└───────────────────────────────┴─────────┘
+
+=== KAZP EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 99.5ms  │
+│ requests_finished_per_minute  │ 554     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 198.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 216.5ms │
+└───────────────────────────────┴─────────┘
+
+=== KR2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 53.1ms  │
+│ requests_finished_per_minute  │ 959     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 106.3ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 125.2ms │
+└───────────────────────────────┴─────────┘
+
+=== L3 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 102.8ms │
+│ requests_finished_per_minute  │ 535     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 205.5ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 224.5ms │
+└───────────────────────────────┴─────────┘
+
+=== MEX1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 93.3ms  │
+│ requests_finished_per_minute  │ 588     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 186.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 204.2ms │
+└───────────────────────────────┴─────────┘
+
+=== MLD1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 69.4ms  │
+│ requests_finished_per_minute  │ 764     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 138.7ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 157.0ms │
+└───────────────────────────────┴─────────┘
+
+=== MO1N EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 71.3ms  │
+│ requests_finished_per_minute  │ 737     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 142.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 162.8ms │
+└───────────────────────────────┴─────────┘
+
+=== NIR1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 88.2ms  │
+│ requests_finished_per_minute  │ 610     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 176.4ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 196.7ms │
+└───────────────────────────────┴─────────┘
+
+=== NSC EMPTY exit=0 bytes=1961
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬────────┐
+│ requests_finished             │ 2      │
+│ requests_failed               │ 0      │
+│ retry_histogram               │ [2]    │
+│ request_avg_failed_duration   │ None   │
+│ request_avg_finished_duration │ 39.9ms │
+│ requests_finished_per_minute  │ 1223   │
+│ requests_failed_per_minute    │ 0      │
+│ request_total_duration        │ 79.7ms │
+│ requests_total                │ 2      │
+│ crawler_runtime               │ 98.1ms │
+└───────────────────────────────┴────────┘
+
+=== PER2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 80.9ms  │
+│ requests_finished_per_minute  │ 648     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 161.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 185.0ms │
+└───────────────────────────────┴─────────┘
+
+=== PL2 EMPTY exit=0 bytes=1961
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬────────┐
+│ requests_finished             │ 2      │
+│ requests_failed               │ 0      │
+│ retry_histogram               │ [2]    │
+│ request_avg_failed_duration   │ None   │
+│ request_avg_finished_duration │ 38.1ms │
+│ requests_finished_per_minute  │ 1263   │
+│ requests_failed_per_minute    │ 0      │
+│ request_total_duration        │ 76.2ms │
+│ requests_total                │ 2      │
+│ crawler_runtime               │ 95.0ms │
+└───────────────────────────────┴────────┘
+
+=== RSK1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 109.6ms │
+│ requests_finished_per_minute  │ 504     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 219.2ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 238.1ms │
+└───────────────────────────────┴─────────┘
+
+=== RSK2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 74.6ms  │
+│ requests_finished_per_minute  │ 716     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 149.2ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 167.5ms │
+└───────────────────────────────┴─────────┘
+
+=== RUP EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 72.4ms  │
+│ requests_finished_per_minute  │ 737     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 144.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 162.7ms │
+└───────────────────────────────┴─────────┘
+
+=== SCGU EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 76.5ms  │
+│ requests_finished_per_minute  │ 699     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 152.9ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 171.6ms │
+└───────────────────────────────┴─────────┘
+
+=== SIN1 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 75.4ms  │
+│ requests_finished_per_minute  │ 713     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 150.8ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 168.4ms │
+└───────────────────────────────┴─────────┘
+
+=== SL2 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 93.3ms  │
+│ requests_finished_per_minute  │ 588     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 186.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 204.0ms │
+└───────────────────────────────┴─────────┘
+
+=== UNLA EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 48.2ms  │
+│ requests_finished_per_minute  │ 1052    │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 96.4ms  │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 114.0ms │
+└───────────────────────────────┴─────────┘
+
+=== WMQ4 EMPTY exit=0 bytes=1977
+[90m[ParselCrawler][0m [32mINFO [0m Current request statistics:
+┌───────────────────────────────┬──────┐
+│ requests_finished             │ 0    │
+│ requests_failed               │ 0    │
+│ retry_histogram               │ [0]  │
+│ request_avg_failed_duration   │ None │
+│ request_avg_finished_duration │ None │
+│ requests_finished_per_minute  │ 0    │
+│ requests_failed_per_minute    │ 0    │
+│ request_total_duration        │ 0s   │
+│ requests_total                │ 0    │
+│ crawler_runtime               │ 0s   │
+└───────────────────────────────┴──────┘
+[90m[ParselCrawler][0m [32mINFO [0m Crawled 0/1 pages, 0 failed requests, desired concurrency 10.
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m current_concurrency = 0; desired_concurrency = 10; cpu = 0; mem = 0; event_loop = 0.0; client_info = 0.0
+[90m[crawlee._autoscaling.autoscaled_pool][0m [32mINFO [0m Waiting for remaining tasks to finish
+[90m[ParselCrawler][0m [32mINFO [0m Final request statistics:
+┌───────────────────────────────┬─────────┐
+│ requests_finished             │ 2       │
+│ requests_failed               │ 0       │
+│ retry_histogram               │ [2]     │
+│ request_avg_failed_duration   │ None    │
+│ request_avg_finished_duration │ 87.3ms  │
+│ requests_finished_per_minute  │ 625     │
+│ requests_failed_per_minute    │ 0       │
+│ request_total_duration        │ 174.6ms │
+│ requests_total                │ 2       │
+│ crawler_runtime               │ 191.9ms │
+└───────────────────────────────┴─────────┘
+
