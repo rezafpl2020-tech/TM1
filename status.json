@@ -8,8 +8,8 @@
     "2021"
   ],
   "last_month": "2026-12",
-  "last_run_at": "2026-12-08T13:14:55+00:00",
+  "last_run_at": "2026-12-09T14:44:13+00:00",
   "last_run_minutes": 21,
-  "last_run_workflow": "scrape-backfill",
-  "minutes_used_this_month": 244
+  "last_run_workflow": "scrape-daily",
+  "minutes_used_this_month": 265
 }
