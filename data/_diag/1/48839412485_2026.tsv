@@ -1,0 +1,7 @@
+comp	status	exit_code	stderr_bytes	stderr_flags	stderr_tail
+20AC	EMPTY	0	1977	none	│ crawler_runtime               │ 547.9ms │ └───────────────────────────────┴─────────┘ 
+A23Q	FAILED	1	4756	none	└───────────────────────────────┴───────────────┘ [90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/4617347: Error status code ret
+ACCQ	FAILED	1	9741	none	[90m[tfmkt.common][0m [31mERROR[0m Failed to scrape https://www.transfermarkt.co.uk/spielbericht/index/spielbericht/3487369: Error status code returned (status code: 502). [90m[tfmkt.common][0m 
+IR1	EMPTY	0	1977	none	│ crawler_runtime               │ 682.8ms │ └───────────────────────────────┴─────────┘ 
+MEX1	EMPTY	0	1977	none	│ crawler_runtime               │ 783.6ms │ └───────────────────────────────┴─────────┘ 
+NSC	EMPTY	0	1977	none	│ crawler_runtime               │ 541.1ms │ └───────────────────────────────┴─────────┘ 
