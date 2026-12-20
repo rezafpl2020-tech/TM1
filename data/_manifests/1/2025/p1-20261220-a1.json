@@ -1,0 +1,255 @@
+{
+  "account_id": "1",
+  "manifest_sha256": "75e10700a8c1ab157c9f4d5ef5606f3c3b071609f7bbdfae802b5adaf02cc930",
+  "observed_at": "2026-12-20T02:54:50.097807+00:00",
+  "partitions": [
+    {
+      "competition": "20AC",
+      "rows": 0,
+      "sha256": null,
+      "status": "EMPTY"
+    },
+    {
+      "competition": "A23Q",
+      "rows": 66,
+      "sha256": "e328f50cc1e3681b514761d0e5ca2ecf51c0f42033dbeb27bdc35ec1bb89181a",
+      "status": "READY"
+    },
+    {
+      "competition": "ACCQ",
+      "rows": 27,
+      "sha256": "bb7c85e97c9125390daeeb19ac5a029d4bea465abdc717a2e6ac723b276ce0e4",
+      "status": "READY"
+    },
+    {
+      "competition": "ARG2",
+      "rows": 648,
+      "sha256": "99f9f0d2f573fee2c29f6c6b5f59a4e4665a2c41907dbc69318ed92aeea8347d",
+      "status": "READY"
+    },
+    {
+      "competition": "BRA2",
+      "rows": 380,
+      "sha256": "d7ee52ae5caf6e82d51f6318be97b0f5449ce0f2cde391bd61fd091c2228f866",
+      "status": "READY"
+    },
+    {
+      "competition": "BZ1A",
+      "rows": 0,
+      "sha256": null,
+      "status": "EMPTY"
+    },
+    {
+      "competition": "CA20",
+      "rows": 6,
+      "sha256": "aa6c84a8bf7176fe90e669ef509d724a456e8b1d5a670c917ee4549c198bab92",
+      "status": "READY"
+    },
+    {
+      "competition": "CA25",
+      "rows": 6,
+      "sha256": "fdcec759306dd95294476b88317b8824d67120c610cc470a1baf8aa26f8199d0",
+      "status": "READY"
+    },
+    {
+      "competition": "CA27",
+      "rows": 6,
+      "sha256": "91f152fa434b5888f24649c001faedb7027f86009263af94002adb2fe253b4a5",
+      "status": "READY"
+    },
+    {
+      "competition": "CA53",
+      "rows": 22,
+      "sha256": "24c235a27b9bca590d5894f0b5296485470eb2cffe64b0ea05f727acc8bb4921",
+      "status": "READY"
+    },
+    {
+      "competition": "CAFA",
+      "rows": 14,
+      "sha256": "110e10bb01444b28ab8dfbd563507c0b972e51181c0c1d70fd37c37a6c3e0260",
+      "status": "READY"
+    },
+    {
+      "competition": "CEQ",
+      "rows": 2,
+      "sha256": "0fd4b8195c4e6af1bd63f2f6ee27dc76703336ada5846865331760d5193ec53d",
+      "status": "READY"
+    },
+    {
+      "competition": "CLI",
+      "rows": 155,
+      "sha256": "ca5b7aa796598ae84e7af8ba23c73c01667f6ddaccd36aa2db9c21f4e3db4f33",
+      "status": "READY"
+    },
+    {
+      "competition": "CLIY",
+      "rows": 22,
+      "sha256": "791f86b9c6e890f50887d053c965d6c2c641434a1cadb3ee8d8b46d1d32839ee",
+      "status": "READY"
+    },
+    {
+      "competition": "CLQ",
+      "rows": 92,
+      "sha256": "c4719ce39e916533cc53a8668067be58149ea8510a536d17cf130a57faa356c2",
+      "status": "READY"
+    },
+    {
+      "competition": "CONC",
+      "rows": 16,
+      "sha256": "594994cafd5d53fe8a3d2883838055a0cdea66b6f1420d1ef7ac9991e2e9b82c",
+      "status": "READY"
+    },
+    {
+      "competition": "CS",
+      "rows": 157,
+      "sha256": "0b465df87116742c44b12b6e6d0e2e5a996e0e0485362a6d709565e6d2926b33",
+      "status": "READY"
+    },
+    {
+      "competition": "ES2",
+      "rows": 462,
+      "sha256": "3cedd9998369b5f23de6ca4e449f8244d7c0513eeb8ebd96a800b4e701a3291d",
+      "status": "READY"
+    },
+    {
+      "competition": "GI1",
+      "rows": 132,
+      "sha256": "276a53908a4fda72e2b098a7aa8e9edbcd3bf82df8e664416215e5a9798084a0",
+      "status": "READY"
+    },
+    {
+      "competition": "IR1",
+      "rows": 180,
+      "sha256": "2aca00bd78fd043d7e8f99e729a5e32423316b842ac5410cce421f6ce07ac050",
+      "status": "READY"
+    },
+    {
+      "competition": "IT1",
+      "rows": 380,
+      "sha256": "f180bab90df0198826c6e9babc837d2a2764b813c1902857573244708d0ecffb",
+      "status": "READY"
+    },
+    {
+      "competition": "JAP3",
+      "rows": 10,
+      "sha256": "7ef8c592354823e9fb0f174ffda64bb1ef8361951ea00914c0aa35d20294c723",
+      "status": "READY"
+    },
+    {
+      "competition": "JEMP",
+      "rows": 80,
+      "sha256": "54648af5bc056e853be8b2895081c99acd9e4397c9b2b7b24275cd4c9e7b7a8b",
+      "status": "READY"
+    },
+    {
+      "competition": "KAZP",
+      "rows": 32,
+      "sha256": "44599993e88cd7592dd7993fd4bd48a3019e9d152dc76c03f604d1c9346405ef",
+      "status": "READY"
+    },
+    {
+      "competition": "KR2",
+      "rows": 198,
+      "sha256": "f683f013b12d6d5000cbd5f5ef8ffe5c515e8c049640b3cd252b97fec3cb5ab6",
+      "status": "READY"
+    },
+    {
+      "competition": "L3",
+      "rows": 380,
+      "sha256": "f98a60946665c9be9b9987fa3ff5d6e2ed2bc1436f1c21a69fb939063cfb74d6",
+      "status": "READY"
+    },
+    {
+      "competition": "MEX1",
+      "rows": 153,
+      "sha256": "217164dd93413b01e6e6dd49113afc35adba13e386fd05510e48ba3f90ad9568",
+      "status": "READY"
+    },
+    {
+      "competition": "MLD1",
+      "rows": 20,
+      "sha256": "bf73630acd1590e074aa0cc99b3057f8f21dd52cc77b36a41c6b08b789684ae0",
+      "status": "READY"
+    },
+    {
+      "competition": "MO1N",
+      "rows": 84,
+      "sha256": "95d28e6a257ca189984dcedb32bb874a11116796dc7248fdd79cf558d136b915",
+      "status": "READY"
+    },
+    {
+      "competition": "NIR1",
+      "rows": 198,
+      "sha256": "211e8e9fc5f0de786056fcb2be40dfb3fe57e0a72c788a01db13706e17da1e82",
+      "status": "READY"
+    },
+    {
+      "competition": "NSC",
+      "rows": 0,
+      "sha256": null,
+      "status": "EMPTY"
+    },
+    {
+      "competition": "PER2",
+      "rows": 144,
+      "sha256": "07133c84011cd0379211c9316ad5a54c0f4db76bb98b0c2a6b18c3a259a182cd",
+      "status": "READY"
+    },
+    {
+      "competition": "PL2",
+      "rows": 306,
+      "sha256": "31b26106cec7fc704a6e9f6bc5ef863694c77a7959ed9ef547c2c1d5de4eae16",
+      "status": "READY"
+    },
+    {
+      "competition": "RSK1",
+      "rows": 228,
+      "sha256": "7f360e3e3b05e5f204480fb88e7a79a942e692f4d4a0abae81768ec6522fb3ae",
+      "status": "READY"
+    },
+    {
+      "competition": "RSK2",
+      "rows": 272,
+      "sha256": "3e24c47b2af2201b67342f5bca2bee7aa2fcff3d5f9ab6051fbe5a06d199602a",
+      "status": "READY"
+    },
+    {
+      "competition": "RUP",
+      "rows": 158,
+      "sha256": "705e2a64c0cdbd169bb0640d02a2ba8016e4bcc587a0efc7a34bf057f7f9c511",
+      "status": "READY"
+    },
+    {
+      "competition": "SCGU",
+      "rows": 15,
+      "sha256": "08e695582c95e46cdd576db36e541d0bef1b160e5c46665f80d75d9715587265",
+      "status": "READY"
+    },
+    {
+      "competition": "SIN1",
+      "rows": 84,
+      "sha256": "1357b57b64e3ac09f6931480a9e964056a4a0bba82bcd95c648d9868716ed4cb",
+      "status": "READY"
+    },
+    {
+      "competition": "SL2",
+      "rows": 240,
+      "sha256": "0a17f339c13fa68ce0e4c8468e1272c6a9272f890775ac5adf9dc9aa1cef2b39",
+      "status": "READY"
+    },
+    {
+      "competition": "UNLA",
+      "rows": 0,
+      "sha256": null,
+      "status": "EMPTY"
+    },
+    {
+      "competition": "WMQ4",
+      "rows": 90,
+      "sha256": "bd3288b801e6630b9bc9b8fc4c256d6c0c0c3872467ce5d8945803000dc206a7",
+      "status": "READY"
+    }
+  ],
+  "schema_version": 1,
+  "season": 2025
+}

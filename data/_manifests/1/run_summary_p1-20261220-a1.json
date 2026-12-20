@@ -1,0 +1,17 @@
+{
+  "account_id": "1",
+  "empty": 10,
+  "empty_policy": "ALL",
+  "failed": 0,
+  "labels": [
+    "2026",
+    "2025"
+  ],
+  "labels_without_manifest": 0,
+  "observed_at": "2026-12-20T02:54:50.153180+00:00",
+  "per_label_ready_empty_failed": [
+    "2026:35/6/0",
+    "2025:37/4/0"
+  ],
+  "ready": 72
+}
