@@ -1,0 +1,10 @@
+comp	status	exit_code	stderr_bytes	stderr_flags	stderr_tail
+20AC	EMPTY	0	1977	none	│ crawler_runtime               │ 532.5ms │ └───────────────────────────────┴─────────┘ 
+ARG2	EMPTY	0	1977	none	│ crawler_runtime               │ 998.5ms │ └───────────────────────────────┴─────────┘ 
+CLI	EMPTY	0	1977	none	│ crawler_runtime               │ 824.1ms │ └───────────────────────────────┴─────────┘ 
+CS	EMPTY	0	1977	none	│ crawler_runtime               │ 622.5ms │ └───────────────────────────────┴─────────┘ 
+IR1	EMPTY	0	1977	none	│ crawler_runtime               │ 1.69s   │ └───────────────────────────────┴─────────┘ 
+MEX1	EMPTY	0	1977	none	│ crawler_runtime               │ 958.9ms │ └───────────────────────────────┴─────────┘ 
+NSC	EMPTY	0	1977	 1 503;	│ crawler_runtime               │ 503.2ms │ └───────────────────────────────┴─────────┘ 
+MYC1	EMPTY	0	1977	none	│ crawler_runtime               │ 553.1ms │ └───────────────────────────────┴─────────┘ 
+A920	EMPTY	0	1977	none	│ crawler_runtime               │ 684.4ms │ └───────────────────────────────┴─────────┘ 
