@@ -1,0 +1,6 @@
+comp	status	exit_code	stderr_bytes	stderr_flags	stderr_tail
+20AC	EMPTY	0	1975	none	│ crawler_runtime               │ 451.2ms │ └───────────────────────────────┴─────────┘ 
+BZ1A	EMPTY	0	1975	none	│ crawler_runtime               │ 1.00s   │ └───────────────────────────────┴─────────┘ 
+NSC	EMPTY	0	1975	none	│ crawler_runtime               │ 470.5ms │ └───────────────────────────────┴─────────┘ 
+UNLA	EMPTY	0	1975	none	│ crawler_runtime               │ 404.7ms │ └───────────────────────────────┴─────────┘ 
+A920	EMPTY	0	1975	none	│ crawler_runtime               │ 618.5ms │ └───────────────────────────────┴─────────┘ 
