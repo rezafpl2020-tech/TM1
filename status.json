@@ -8,8 +8,8 @@
     "1999"
   ],
   "last_month": "2026-12",
-  "last_run_at": "2026-12-30T09:04:03+00:00",
+  "last_run_at": "2026-12-31T09:02:33+00:00",
   "last_run_minutes": 2,
   "last_run_workflow": "scrape-daily",
-  "minutes_used_this_month": 895
+  "minutes_used_this_month": 897
 }
